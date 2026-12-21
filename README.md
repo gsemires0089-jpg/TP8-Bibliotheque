@@ -1,9 +1,9 @@
-# TP8 - Gestion d'une Bibliothèque
+# TP8 - Gestion d'une BibliothÃ¨que
 
-## Présentation
-Application de gestion d'une bibliothèque développée avec Laravel.
+## PrÃ©sentation
+Application de gestion d'une bibliothÃ¨que dÃ©veloppÃ©e avec Laravel.
 
-## Technologies utilisées
+## Technologies utilisÃ©es
 - Laravel 13
 - PHP
 - MariaDB
@@ -16,11 +16,11 @@ Application de gestion d'une bibliothèque développée avec Laravel.
 - backend : API REST Laravel
 - frontend : Interface utilisateur
 
-## Fonctionnalités
+## FonctionnalitÃ©s
 - Afficher les livres
 - Ajouter un livre
 - Modifier un livre
 - Supprimer un livre
 
-## Exécution
+## ExÃ©cution
 php artisan serve
